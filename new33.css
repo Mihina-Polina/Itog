@@ -416,7 +416,6 @@
 #left-text,
 #right-text {
     position: fixed !important;
-    top: 50% !important;
     bottom: auto !important;
     width: max-content !important;
     transform-origin: center !important;
@@ -425,12 +424,14 @@
 }
 
 #left-text {
+    top: 30% !important;
     left: 5% !important;
     right: auto !important;
     transform: translate(-50%, -50%) rotate(-90deg) !important;
 }
 
 #right-text {
+    top: 70% !important;
     right: 5% !important;
     left: auto !important;
     transform: translate(50%, -50%) rotate(90deg) !important;
