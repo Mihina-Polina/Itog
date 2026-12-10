@@ -411,7 +411,7 @@
 
     transform: translateY(-50%) rotate(-90deg);
 
-    transform-origin: right center;
+    transform-origin: left center;
 
     z-index: var(--z-ui);
 
