@@ -413,6 +413,17 @@
     }  
 
 }
+#left-text {
+position: fixed !important;
+right: 5% !important;
+left: auto !important;
+top: 50% !important;
+bottom: auto !important;
+transform: translateY(-50%) rotate(90deg) !important;
+transform-origin: right center !important;
+z-index: 9999 !important;
+display: block !important;
+}
 #right-text {
 
 position: fixed !important;
