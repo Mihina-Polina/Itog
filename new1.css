@@ -415,25 +415,15 @@
 }
 #right-text {
 
-    position: fixed;
-
-    right: 5%;
-
-    top: 65%;
-
-    transform: translateY(50%) rotate(90deg);
-
-    transform-origin: right center;
-
-    z-index: var(--z-ui);
-
-    font-family: var(--font-mono);
-
-    font-size: 0.65rem;
-
-    letter-spacing: 0.15em;
-
-    text-transform: uppercase;
+position: fixed !important;
+right: 5% !important;
+left: auto !important;
+top: 50% !important;
+bottom: auto !important;
+transform: translateY(-50%) rotate(90deg) !important;
+transform-origin: right center !important;
+z-index: 9999 !important;
+display: block !important;
 
 }
 @layer cards {
