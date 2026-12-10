@@ -413,7 +413,7 @@
     }  
 
 }
-#left-text {
+#-text {
 position: fixed !important;
 right: 5% !important;
 left: auto !important;
