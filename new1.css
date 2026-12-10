@@ -402,27 +402,15 @@
 
   }
 #left-text {
-
-    position: fixed;
-
-    left: 5%;
-
-    top: 40%;
-
-    transform: translateY(-50%) rotate(-90deg);
-
-    transform-origin: left center;
-
-    z-index: var(--z-ui);
-
-    font-family: var(--font-mono);
-
-    font-size: 0.65rem;
-
-    letter-spacing: 0.15em;
-
-    text-transform: uppercase;
-
+  position: fixed !important;
+  left: 5% !important;
+  top: 40% !important;
+  transform: translateY(-50%) rotate(-90deg) !important;
+  transform-origin: left center !important;
+  z-index: 9999 !important;
+  display: block !important;
+  color: #3a6e00 !important; /* временно задайте яркий цвет для проверки */
+}
   
 
   a {
